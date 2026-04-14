@@ -1,0 +1,102 @@
+<script src="https://cdn.tailwindcss.com"></script>
+<body class="bg-gray-50 flex items-center justify-center h-screen font-sans text-gray-900">
+    <div class="bg-white p-10 rounded-2xl shadow-xl w-full max-w-md border border-gray-100">
+        <div class="text-center mb-10">
+            <h1 class="text-3xl font-bold text-green-600 tracking-tight">Core Clean</h1>
+            <p class="text-gray-400 mt-2">Masuk untuk mengelola kebersihan lingkungan</p>
+        </div>
+        <form action="#" class="space-y-6">
+            <div>
+                <label class="block text-sm font-medium mb-2">Email Address</label>
+                <input type="email" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all" placeholder="name@GMAIL.com">
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-2">Password</label>
+                <input type="password" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all" placeholder="12345">
+            </div>
+            <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 rounded-xl transition-all shadow-lg shadow-green-200">
+                Sign In
+            </button>
+        </form>
+    </div>
+</body>
+<nav class="bg-white/80 backdrop-blur-md border-b sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <span class="text-xl font-bold text-green-600">EcoClean</span>
+        <a href="#" class="text-sm font-medium text-gray-600 hover:text-green-600">Admin Login</a>
+    </div>
+</nav>
+
+<main class="max-w-2xl mx-auto mt-16 px-6">
+    <div class="mb-12">
+        <h2 class="text-4xl font-extrabold mb-4">Laporkan Sampah</h2>
+        <p class="text-gray-500 text-lg">Bantu kami menjaga lingkungan tetap asri dengan melaporkan penumpukan sampah di sekitar Anda.</p>
+    </div>
+
+    <form class="space-y-8">
+        <div class="grid grid-cols-1 gap-6">
+            <div class="group">
+                <label class="block text-sm font-semibold mb-3">Lokasi Penemuan</label>
+                <input type="text" placeholder="Jl. Merdeka No. 10..." class="w-full bg-gray-50 border-b-2 border-gray-200 py-3 focus:border-green-600 outline-none transition-colors">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-3">Jenis Sampah</label>
+                <select class="w-full bg-gray-50 border-b-2 border-gray-200 py-3 focus:border-green-600 outline-none">
+                    <option>Organik</option>
+                    <option>Anorganik (Plastik/Logam)</option>
+                    <option>B3 (Limbah Berbahaya)</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-3">Foto Bukti</label>
+                <div class="border-2 border-dashed border-gray-300 rounded-2xl p-8 text-center hover:border-green-500 cursor-pointer transition-all">
+                    <p class="text-gray-400">Klik atau drag foto ke sini</p>
+                </div>
+            </div>
+        </div>
+        <button class="px-8 py-4 bg-gray-900 text-white rounded-full font-medium hover:bg-black transition-all">Kirim Laporan</button>
+    </form>
+</main>
+<div class="flex min-h-screen bg-gray-50">
+    <aside class="w-64 bg-white border-r hidden md:block">
+        <div class="p-8">
+            <span class="text-2xl font-bold text-green-600">EcoClean</span>
+        </div>
+        <nav class="px-4 space-y-2">
+            <a href="#" class="block px-4 py-3 bg-green-50 text-green-700 rounded-xl font-medium">Laporan Masuk</a>
+            <a href="#" class="block px-4 py-3 text-gray-500 hover:bg-gray-100 rounded-xl">Data Petugas</a>
+            <a href="#" class="block px-4 py-3 text-gray-500 hover:bg-gray-100 rounded-xl">Statistik</a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 p-10">
+        <header class="flex justify-between items-center mb-10">
+            <h2 class="text-2xl font-bold italic">Dashboard Admin</h2>
+            <div class="flex items-center gap-4">
+                <span class="text-sm font-medium">Administrator</span>
+                <div class="w-10 h-10 bg-gray-200 rounded-full"></div>
+            </div>
+        </header>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+            <table class="w-full text-left border-collapse">
+                <thead class="bg-gray-50 border-b">
+                    <tr>
+                        <th class="p-5 text-sm font-semibold text-gray-600">Lokasi</th>
+                        <th class="p-5 text-sm font-semibold text-gray-600">Kategori</th>
+                        <th class="p-5 text-sm font-semibold text-gray-600">Status</th>
+                        <th class="p-5 text-sm font-semibold text-gray-600">Aksi</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr class="hover:bg-gray-50">
+                        <td class="p-5 text-sm text-gray-700">Jl. ayahanda No. 5</td>
+                        <td class="p-5 text-sm"><span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold">ANORGANIK</span></td>
+                        <td class="p-5 text-sm text-orange-500 font-medium italic italic">Pending</td>
+                        <td class="p-5"><button class="text-green-600 hover:underline text-sm font-semibold italic">Selesaikan</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
